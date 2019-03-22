@@ -63,16 +63,16 @@
 4. A list of students will appear on the page that match the search criteria
 5. Click the [[Select_Button]] next to the student's name.
 6. Page reflects to display which ID is selected[[]]
-7. Click on the [[view_Student_Interaction_Button]]
+7. Click on the [[https://github.com/adammah/UPLS/blob/master/assets/view_student_interaction.JPG]]
 8. List of Interactions appear on page
 9. Click on [[select_button]] to view the details of the interaction
 10. Click [[back_button]] to navigate back to main menu
 
 # Edit an interaction with a Student:
-Click on edit_Interaction_button from Main menu
+Click on [[https://github.com/adammah/UPLS/blob/master/assets/edit_student_interaction_button.JPG]] from Main menu
 Enter in one of the seach fields (First Name, Last Name, Email or Student ID Number).
-Click Search_button
+Click [[https://github.com/adammah/UPLS/blob/master/assets/search_button.JPG]]
 A list of students will appear on the page that match the search criteria
-Click the Select_Button next to the student's name.
+Click the [[Select_Butto]]n next to the student's name.
 Page reflects to display which ID is selected
-Click on the edit_Student_Interaction_Button
+Click on the [[https://github.com/adammah/UPLS/blob/master/assets/edit_student_interaction_button.JPG]]
