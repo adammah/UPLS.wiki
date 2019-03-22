@@ -1,38 +1,42 @@
 # Enter in a batch of student information
-1. Click [[https://github.com/adammah/UPLS/assets/Admin_Menu_button.jpg]]  from Main Page
-2. Click on Batch Ingest
-3. Click on Choose File
+1. Click [[https://github.com/adammah/UPLS/blob/master/assets/Add_student_interactiong_button.JPG]]  from Main Page
+2. Click on [[https://github.com/adammah/UPLS/blob/master/assets/Batch_ingest_button.JPG]]
+3. Click on [[https://github.com/adammah/UPLS/blob/master/assets/choose_file_button.JPG]]
 4. Select the desired .TSV file you wish to upload to the database.
-5. Click on Submit
-6. Click OK in Dialog Box that appears showing how many students you are adding
-7. Click OK in Dialog that appears showing how many students were added, and how many errors
-8. Review Errors Page
-9. Close Errors Page
-10. Click on Return to Main Menu
+5. Click [[https://github.com/adammah/UPLS/blob/master/assets/open_button.JPG]] to select the .TSV
+6. Click on [[https://github.com/adammah/UPLS/blob/master/assets/submit_button.JPG]]
+7. Click [[https://github.com/adammah/UPLS/blob/master/assets/ok_button.JPG]] in Dialog Box that appears showing how many students you are adding
+8. Click [[https://github.com/adammah/UPLS/blob/master/assets/ok_button.JPG]] in Dialog that appears showing how many students were added, and how many errors
+9. Review Errors Page
+10. Close Errors Page
+11. Click on [[https://github.com/adammah/UPLS/blob/master/assets/return_to_main_button.JPG]]
 
 # View a single student's information
 
-Select View Student from Main Menu
-Enter the student's information into one of the five search fields.
-A list of students will appear who match the search criteria.
-Click on Select button next to the student whose information you wish to view
-Search page will tell you what Student ID is you've selected to view.
-Click on View Student to view a student's information.
-To Return to the main menu: Click on Return.
-To edit the current student's information: Click on Edit Student to go to edit the student's information.
+1. Select [[https://github.com/adammah/UPLS/blob/master/assets/View%20Student%20Button.JPG]] from Main Menu
+2. Enter the student's information into one of the five search fields.
+3. A list of students will appear who match the search criteria.
+4. Click on [[Select_button_image_goes_here]] next to the student whose information you wish to view
+5. Search page will tell you what Student ID is you've selected to view.
+6. Click on [[https://github.com/adammah/UPLS/blob/master/assets/View%20Student%20Button.JPG]] to view a student's information.
+7. To Return to the main menu: [[https://github.com/adammah/UPLS/blob/master/assets/return_to_main_button.JPG]]
+8. To edit the current student's information: Click on [[https://github.com/adammah/UPLS/blob/master/assets/edit_student_button.JPG]] to go to edit the student's information.
 
 # Email a Student or group of Students
 
-Click on Group Email from main menu.
-On Criteria drop down menu, select which criteria to narrow the group of students you'd like to email.
-Page will update to reflect how many students you are sending the email to.
-Enter in the Subject line of the email you'd like to send from your drafts folder.
-Email subject line and body text will be shown to confirm that correct message is selected.
-Click on Send to send the email.
-Alert pops up indicating that email was successful.
-Automatically redirected back to main page.
+1. Click on [[https://github.com/adammah/UPLS/blob/master/assets/group_email_button.JPG]] from main menu.
+2. Select which criteria to narrow the group of students you'd like to email [[https://github.com/adammah/UPLS/blob/master/assets/email_criteria.JPG]] 
+3. To further narrow the group of students to email, click [[https://github.com/adammah/UPLS/blob/master/assets/add_criteria_button.JPG]] 
+4. Click [[https://github.com/adammah/UPLS/blob/master/assets/continue_button.JPG]]
+5. Enter in the Subject line of the email you'd like to send from your drafts folder [[https://github.com/adammah/UPLS/blob/master/assets/subject_line.JPG]]
+6. Click [[https://github.com/adammah/UPLS/blob/master/assets/continue_button.JPG]]
+7. Email subject line and body text will be shown to confirm that correct message is selected.
+8. Click on [[https://github.com/adammah/UPLS/blob/master/assets/send_button.JPG]] to send the email.
+9. Alert pops up indicating that email was successful.
+10. Automatically redirected back to main page.
 
 # Add an interaction with a Student:
+
 Click on Add_Interaction_button from Main menu
 Enter in one of the search fields (First Name, Last Name, Email or Student ID Number).
 Click Search_button
