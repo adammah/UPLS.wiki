@@ -1,5 +1,5 @@
 # Enter in a batch of student information
-1. Click  admin button from Main Page
+1. Click [[https://github.com/adammah/UPLS/assets/admin_menu_button.jpg]]  from Main Page
 2. Click on Batch Ingest
 3. Click on Choose File
 4. Select the desired .TSV file you wish to upload to the database.
