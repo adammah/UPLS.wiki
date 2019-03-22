@@ -15,17 +15,18 @@
 
 1. Select [[https://github.com/adammah/UPLS/blob/master/assets/View%20Student%20Button.JPG]] from Main Menu
 2. Enter the student's information into one of the five search fields.
-3. A list of students will appear who match the search criteria.
-4. Click on [[Select_button_image_goes_here]] next to the student whose information you wish to view
-5. Search page will tell you what Student ID is you've selected to view.
-6. Click on [[https://github.com/adammah/UPLS/blob/master/assets/View%20Student%20Button.JPG]] to view a student's information.
-7. To Return to the main menu: [[https://github.com/adammah/UPLS/blob/master/assets/return_to_main_button.JPG]]
-8. To edit the current student's information: Click on [[https://github.com/adammah/UPLS/blob/master/assets/edit_student_button.JPG]] to go to edit the student's information.
+3. Click on [[https://github.com/adammah/UPLS/blob/master/assets/search_button.JPG]]
+4. A list of students will appear who match the search criteria.
+5. Click on [[Select_button_image_goes_here]] next to the student whose information you wish to view
+6. Search page will tell you what Student ID is you've selected to view.
+7. Click on [[https://github.com/adammah/UPLS/blob/master/assets/View%20Student%20Button.JPG]] to view a student's information.
+8. To Return to the main menu: [[https://github.com/adammah/UPLS/blob/master/assets/return_to_main_button.JPG]]
+9. To edit the current student's information: Click on [[https://github.com/adammah/UPLS/blob/master/assets/edit_student_button.JPG]] to go to edit the student's information.
 
 # Email a Student or group of Students
 
 1. Click on [[https://github.com/adammah/UPLS/blob/master/assets/group_email_button.JPG]] from main menu.
-2. Select which criteria to narrow the group of students you'd like to email [[https://github.com/adammah/UPLS/blob/master/assets/email_criteria.JPG]] 
+2. Select which criteria to narrow the group of students you'd like to email (hold CTRL to select more than one value from the list)[[https://github.com/adammah/UPLS/blob/master/assets/email_criteria.JPG]] 
 3. To further narrow the group of students to email, click [[https://github.com/adammah/UPLS/blob/master/assets/add_criteria_button.JPG]] 
 4. Click [[https://github.com/adammah/UPLS/blob/master/assets/continue_button.JPG]]
 5. Enter in the Subject line of the email you'd like to send from your drafts folder [[https://github.com/adammah/UPLS/blob/master/assets/subject_line.JPG]]
@@ -37,14 +38,14 @@
 
 # Add an interaction with a Student:
 
-Click on Add_Interaction_button from Main menu
-Enter in one of the search fields (First Name, Last Name, Email or Student ID Number).
-Click Search_button
-A list of students will appear on the page that match the search criteria
-Click the Select_Button next to the student's name.
-Page reflects to display which ID is selected
-Click on the Add_Student_Interaction_Button
-Enter in the interaction information:
+1. Click on [[https://github.com/adammah/UPLS/blob/master/assets/add_interaction_button.JPG]] from Main menu
+2. Enter in one of the search fields (First Name, Last Name, Email or Student ID Number).
+3. Click [[https://github.com/adammah/UPLS/blob/master/assets/search_button.JPG]]
+4. A list of students will appear on the page that match the search criteria
+5. Click the [[Select_Button]] next to the student's name.
+6. Page reflects to display which ID is selected
+7. Click on the [[https://github.com/adammah/UPLS/blob/master/assets/Add_student_interactiong_button.JPG]]
+8. Enter in the interaction information:
 	The interaction Type
 	The interaction Date
 	Whether the interaction was librarian initiated
@@ -53,19 +54,19 @@ Enter in the interaction information:
 	Communication channel used
 	Any relevant links provided
 	Any notes needed
-Click on submit_button to add the interaction, or cancel to return to main page
+9. Click on [[https://github.com/adammah/UPLS/blob/master/assets/submit_button.JPG]] to add the interaction, or [[cancel]] to return to main page
 
 # View an interaction with a Student:
-Click on view_Interaction_button from Main menu
-Enter in one of the search fields (First Name, Last Name, Email or Student ID Number).
-Click Search_button
-A list of students will appear on the page that match the search criteria
-Click the Select_Button next to the student's name.
-Page reflects to display which ID is selected
-Click on the view_Student_Interaction_Button
-List of Interactions appear on page
-Click on select_button to view the details of the interaction
-Click back_button to navigate back to main menu
+1. Click on [[view_Interaction_button]] from Main menu
+2. Enter in one of the search fields (First Name, Last Name, Email or Student ID Number).
+3. Click [[https://github.com/adammah/UPLS/blob/master/assets/search_button.JPG]]
+4. A list of students will appear on the page that match the search criteria
+5. Click the [[Select_Button]] next to the student's name.
+6. Page reflects to display which ID is selected[[]]
+7. Click on the [[view_Student_Interaction_Button]]
+8. List of Interactions appear on page
+9. Click on [[select_button]] to view the details of the interaction
+10. Click [[back_button]] to navigate back to main menu
 
 # Edit an interaction with a Student:
 Click on edit_Interaction_button from Main menu
