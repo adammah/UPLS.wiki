@@ -1,18 +1,14 @@
 # Enter in a batch of student information
-1. Click  button from Main Page
-
-Click on Batch Ingest
-Click on Choose File
-Select File Window apears
-Select the desired .TSV file you wish to upload to the database.
-Click on Submit
-Dialog Box appears showing how many students you are adding, with a confirm box
-Click OK
-Dialog appears showing how many students were added, and how many errors
-Click OK
-Error Page will appear displaying all the students with incorrect data that will need to be corrected in the .TSV file
-Close Errors Tab
-CLick on Return to Main Menu
+1. Click  admin button from Main Page
+2. Click on Batch Ingest
+3. Click on Choose File
+4. Select the desired .TSV file you wish to upload to the database.
+5. Click on Submit
+6. Click OK in Dialog Box that appears showing how many students you are adding
+7. Click OK in Dialog that appears showing how many students were added, and how many errors
+8. Review Errors Page
+9. Close Errors Page
+10. Click on Return to Main Menu
 
 # View a single student's information
 
